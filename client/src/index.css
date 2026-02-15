@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body {
+    @apply bg-slate-50 text-slate-800 font-sans;
+    font-family: 'Inter', sans-serif;
+}
